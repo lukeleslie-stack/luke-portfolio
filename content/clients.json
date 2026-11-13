@@ -43,28 +43,6 @@
       ],
       "link": "https://chqwebadmin.wixsite.com/my-site-2",
       "link_text": "View site in progress →"
-    },
-    {
-      "status": "Empty",
-      "org": "",
-      "name": "Client website — Case study 03",
-      "blurb": "Reserved for Luke's next real client website project.",
-      "details": [
-        {
-          "label": "Client",
-          "text": "to be added"
-        },
-        {
-          "label": "Screenshots",
-          "text": "to be added"
-        },
-        {
-          "label": "Scope",
-          "text": "to be added"
-        }
-      ],
-      "link": "",
-      "link_text": ""
     }
   ]
 }
