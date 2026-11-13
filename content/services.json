@@ -1,0 +1,56 @@
+{
+  "services": [
+    {
+      "name": "Brand Identity",
+      "description": "Logos, colour systems, typography and brand guides — a complete identity your customers recognise anywhere.",
+      "deliverables": [
+        "Logo suite (primary, secondary, icon)",
+        "Colour & typography system",
+        "Brand guidelines document",
+        "Social profile starter kit"
+      ],
+      "best_for": "new brands and rebrands that need to look established from day one",
+      "price": "",
+      "price_note": "Price on enquiry"
+    },
+    {
+      "name": "Packaging & Labels",
+      "description": "Labels, cans and brochures designed to win attention on the shelf and explain the product in seconds.",
+      "deliverables": [
+        "Label / pack design, full wrap",
+        "Flavour & variant systems",
+        "Realistic product mockups",
+        "Print-ready files (CMYK, dielines)"
+      ],
+      "best_for": "food, beverage and wellness brands",
+      "price": "",
+      "price_note": "Price on enquiry"
+    },
+    {
+      "name": "Social & Ad Design",
+      "description": "Scroll-stopping campaign creative for launches and ongoing content.",
+      "deliverables": [
+        "Static ad & post design",
+        "Product hero compositions",
+        "Campaign key visuals",
+        "Templates you can reuse"
+      ],
+      "best_for": "",
+      "price": "",
+      "price_note": "Per-project or monthly · typical timeline 3–7 days"
+    },
+    {
+      "name": "Website / UI-UX",
+      "description": "Wireframes, landing pages and high-fidelity desktop and mobile screens — plus Wix websites, built and ready to launch.",
+      "deliverables": [
+        "Landing pages & full website UI",
+        "Wireframes & user flows",
+        "High-fidelity desktop & mobile screens",
+        "Design system & developer handoff notes"
+      ],
+      "best_for": "businesses that need a website that looks good and actually converts",
+      "price": "",
+      "price_note": "Price on enquiry"
+    }
+  ]
+}

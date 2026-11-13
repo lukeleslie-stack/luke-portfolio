@@ -1,0 +1,70 @@
+{
+  "clients": [
+    {
+      "status": "Live",
+      "org": "UK charity · London",
+      "name": "Stars of David Christian Aid",
+      "blurb": "A full Wix website for a UK charity and community organisation in London. Mission, news, events, newsletter and donations — designed and built end to end.",
+      "details": [
+        {
+          "label": "Status",
+          "text": "Live — Real client website, designed and built on Wix"
+        },
+        {
+          "label": "Sections",
+          "text": "Mission · Pledge · Latest news · Events · Newsletter · Donate"
+        },
+        {
+          "label": "Platform",
+          "text": "Wix"
+        }
+      ],
+      "link": "https://www.starsofdavid7.com/",
+      "link_text": "Visit live site →"
+    },
+    {
+      "status": "In progress",
+      "org": "Non-profit hospital · Quetta",
+      "name": "Christian Hospital Quetta (CHQ)",
+      "blurb": "A website for a non-profit charitable hospital founded in 1886. Home, About, Board and Donate pages built; Services and Projects still being finished.",
+      "details": [
+        {
+          "label": "Status",
+          "text": "In progress — Real client website, designed and built on Wix"
+        },
+        {
+          "label": "Built so far",
+          "text": "Home · About · Board of Directors · Donate"
+        },
+        {
+          "label": "Platform",
+          "text": "Wix"
+        }
+      ],
+      "link": "https://chqwebadmin.wixsite.com/my-site-2",
+      "link_text": "View site in progress →"
+    },
+    {
+      "status": "Empty",
+      "org": "",
+      "name": "Client website — Case study 03",
+      "blurb": "Reserved for Luke's next real client website project.",
+      "details": [
+        {
+          "label": "Client",
+          "text": "to be added"
+        },
+        {
+          "label": "Screenshots",
+          "text": "to be added"
+        },
+        {
+          "label": "Scope",
+          "text": "to be added"
+        }
+      ],
+      "link": "",
+      "link_text": ""
+    }
+  ]
+}

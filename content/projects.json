@@ -1,0 +1,94 @@
+{
+  "projects": [
+    {
+      "id": "aura",
+      "title": "AURA — Sparkling Adaptogenic Elixir",
+      "cat": [
+        "branding",
+        "packaging"
+      ],
+      "tag": "Concept project",
+      "img": "assets/aura-lineup.jpg",
+      "alt": "AURA three-flavour can lineup",
+      "short": "A premium sparkling adaptogenic elixir brand, built from scratch: logo system, three flavour can labels, and a full brand guide. Yuzu Citrus, Wild Berry Botanical, Tropical Mango — three flavours, one balance.",
+      "role": "Brand identity, packaging, brand guidelines",
+      "scope": "Logo system · 3 can designs (front + full wrap) · Brand guide",
+      "year": "2025",
+      "problem": "A crowded wellness-drinks shelf where every can shouts. AURA needed to feel calm and premium — and still get picked up in three seconds.",
+      "approach": "Deep teal identity with a gold-to-teal gradient mark, flavour-led colour coding, and generous negative space. Each flavour got its own front design plus a print-ready full wrap, then the whole system was documented in a brand identity guide.",
+      "result": "Three shelf-ready flavours — Yuzu Citrus, Wild Berry Botanical, Tropical Mango — that read as one family from across the aisle and stay distinct up close.",
+      "thumbs": [
+        "assets/aura-yuzu.jpg",
+        "assets/aura-berry.jpg",
+        "assets/aura-mango.jpg"
+      ],
+      "thumbAlt": [
+        "AURA Yuzu Citrus can front",
+        "AURA Wild Berry Botanical can front",
+        "AURA Tropical Mango can front"
+      ],
+      "order": 1
+    },
+    {
+      "id": "vitalora",
+      "title": "VITALORA — Green Reset Supplement",
+      "cat": [
+        "packaging",
+        "branding"
+      ],
+      "tag": "Concept project",
+      "img": "assets/vitalora-hero.jpg",
+      "alt": "VITALORA Green Reset bottle with label on vivid green background",
+      "short": "A label and mockup set for a liquid botanical supplement — Chlorophyll + Zeolite, 60 mL. Front, back and Supplement Facts, shown on a realistic product mockup.",
+      "role": "Label design, product mockups",
+      "scope": "Front / back / facts labels · Photorealistic mockup set",
+      "year": "2025",
+      "problem": "Wellness supplements live or die on trust. The label had to carry dense regulatory-style information — ingredients, facts, usage — without looking cluttered or cheap.",
+      "approach": "A strict information hierarchy on a deep green system: clean front with the product promise, structured back panel, and a standards-accurate Supplement Facts layout — then composited onto real product photography so the client sees the shelf result, not a flat file.",
+      "result": "A complete three-panel label set and a realistic hero + trio mockup series that shows exactly how the product presents in the real world.",
+      "extraImg": "assets/vitalora-trio.jpg",
+      "extraAlt": "VITALORA trio mockup — back, front and Supplement Facts bottles",
+      "order": 2
+    },
+    {
+      "id": "north",
+      "title": "NORTH — Cold Brew Coffee",
+      "cat": [
+        "social",
+        "branding"
+      ],
+      "tag": "Student assignment",
+      "img": "assets/north-ad.jpg",
+      "alt": "NORTH cold brew social ad — Better Days Brew Here",
+      "short": "A complete cold coffee campaign: social ad and can design, built around one idea — ‘Better Days Brew Here.’",
+      "role": "Campaign design, packaging presentation",
+      "scope": "Social ad campaign · Can design presentation · Logo lockup",
+      "year": "2025",
+      "problem": "Cold brew is a morning ritual product sold on feeling as much as flavour. The ads needed warmth and craft — without losing the brand mark in the artwork.",
+      "approach": "A diagonal-cut composition pairing a golden coffee-farm scene with deep forest green, oversized ghost typography behind the product, and the brand's exact logo composited untouched. The can itself was art-directed in two colourways for the final presentation.",
+      "result": "A finished campaign set — hero social ad plus green and cream can editions — presented in a full examiner deck with rationale and colour system.",
+      "extraImg": "assets/north-cream-can.jpg",
+      "extraAlt": "NORTH cream can advertisement",
+      "order": 3
+    },
+    {
+      "id": "verde",
+      "title": "Verde & Co. Botanicals — Tri-fold Brochure",
+      "cat": [
+        "print",
+        "branding"
+      ],
+      "tag": "Concept project",
+      "img": "assets/verde-brochure.jpg",
+      "alt": "Verde and Co. Botanicals tri-fold brochure mockup",
+      "short": "A tri-fold brochure for a botanical brand — clean layout, honest product story, designed to feel as natural as the product itself.",
+      "role": "Print design, layout",
+      "scope": "Tri-fold brochure (6 panels) · Realistic print mockup",
+      "year": "2025",
+      "problem": "Botanical brands often tip into either clinical or chaotic. Verde & Co. needed print that felt grown-up and calm — and a presentation that proved it works folded, not just flat.",
+      "approach": "Editorial layout with a restrained botanical palette, clear panel-by-panel reading order for the fold, and typography that carries the brand without decoration doing the heavy lifting.",
+      "result": "A print-ready six-panel brochure, presented as a photorealistic folded mockup built from the untouched original artwork.",
+      "order": 4
+    }
+  ]
+}

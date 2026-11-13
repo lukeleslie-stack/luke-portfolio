@@ -1,0 +1,151 @@
+# Decap CMS config for Luke's graphic-design portfolio.
+# Repo: lukeleslie-stack/luke-portfolio (create it first — see README.md).
+# This file is the admin panel's whole definition: change it and /admin changes.
+backend:
+  name: github
+  repo: lukeleslie-stack/luke-portfolio
+  branch: main
+  # Auth: GitHub OAuth is NOT built into Decap. Use ONE of:
+  #   (a) Netlify hosting + Netlify Identity + Git Gateway (easiest), or
+  #   (b) Cloudflare Pages + a Decap GitHub OAuth proxy Worker.
+  # See README.md step 3 before inviting Luke as an editor.
+
+site_url: https://luke-portfolio.pages.dev
+display_url: https://luke-portfolio.pages.dev
+logo_url: /assets/l-logo.svg
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+editor:
+  preview: false
+
+collections:
+  - name: "site"
+    label: "Site text"
+    files:
+      - name: "site"
+        label: "Site text (hero, stats, About, process)"
+        file: "content/site.json"
+        fields:
+          - { label: "Availability line", name: "availability", widget: "string" }
+          - { label: "Hero eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Hero subhead", name: "hero_sub", widget: "string" }
+          - { label: "Hero intro (lede)", name: "lede", widget: "text" }
+          - { label: "Tools", name: "tools", widget: "list", field: { label: "Tool", name: "tool", widget: "string" } }
+          - label: "Stats strip"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Value", name: "value", widget: "string", hint: "e.g. 5+, 100, 24, Worldwide" }
+              - { label: "Suffix", name: "suffix", widget: "string", required: false, hint: "e.g. yrs, %, hrs — leave blank for a word value" }
+              - { label: "Label", name: "label", widget: "string" }
+          - { label: "Selected Work intro", name: "work_intro", widget: "text" }
+          - { label: "Services intro", name: "services_intro", widget: "text" }
+          - label: "Process steps"
+            name: "process"
+            widget: "list"
+            fields:
+              - { label: "Step title", name: "title", widget: "string" }
+              - { label: "Step text", name: "text", widget: "text" }
+          - { label: "About paragraphs", name: "about_paragraphs", widget: "list", field: { label: "Paragraph", name: "paragraph", widget: "text" } }
+          - { label: "Focus areas", name: "focus_areas", widget: "list", field: { label: "Focus area", name: "area", widget: "string" } }
+          - label: "Trust list"
+            name: "trust"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Text", name: "text", widget: "text" }
+          - { label: "Closing heading", name: "closing_title", widget: "string" }
+          - { label: "Closing text", name: "closing_text", widget: "text" }
+          - { label: "Form intro", name: "form_intro", widget: "text" }
+
+  - name: "projects"
+    label: "Projects"
+    files:
+      - name: "projects"
+        label: "Selected Work projects"
+        file: "content/projects.json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            hint: "Drag to reorder. The grid and case-study modals update from this list."
+            fields:
+              - { label: "ID (short, no spaces)", name: "id", widget: "string", hint: "e.g. aura — do not change an existing ID" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Label", name: "tag", widget: "select", options: ["Concept project", "Student assignment", "Real client work"] }
+              - { label: "Image", name: "img", widget: "image" }
+              - { label: "Image alt text", name: "alt", widget: "string" }
+              - { label: "Short blurb (card)", name: "short", widget: "text" }
+              - { label: "Role", name: "role", widget: "string" }
+              - { label: "Scope", name: "scope", widget: "string" }
+              - { label: "Year", name: "year", widget: "string" }
+              - label: "Categories (filters)"
+                name: "cat"
+                widget: "select"
+                multiple: true
+                options: ["branding", "packaging", "social", "print", "uiux"]
+              - { label: "The problem", name: "problem", widget: "text" }
+              - { label: "The approach", name: "approach", widget: "text" }
+              - { label: "The result", name: "result", widget: "text" }
+              - { label: "Extra images", name: "thumbs", widget: "list", required: false, field: { label: "Image", name: "image", widget: "image" } }
+              - { label: "Extra image alt texts", name: "thumbAlt", widget: "list", required: false, field: { label: "Alt text", name: "alt", widget: "string" } }
+              - { label: "Extra full-width image", name: "extraImg", widget: "image", required: false }
+              - { label: "Extra image alt text", name: "extraAlt", widget: "string", required: false }
+              - { label: "Order", name: "order", widget: "number", value_type: "int", default: 1 }
+
+  - name: "clients"
+    label: "Client websites"
+    files:
+      - name: "clients"
+        label: "Real client websites (UI/UX panel)"
+        file: "content/clients.json"
+        fields:
+          - label: "Client websites"
+            name: "clients"
+            widget: "list"
+            fields:
+              - { label: "Status", name: "status", widget: "select", options: ["Live", "In progress", "Empty"] }
+              - { label: "Organisation line", name: "org", widget: "string", required: false, hint: "e.g. UK charity · London" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Blurb", name: "blurb", widget: "text" }
+              - label: "Details"
+                name: "details"
+                widget: "list"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Text", name: "text", widget: "string" }
+              - { label: "Link", name: "link", widget: "string", required: false }
+              - { label: "Link text", name: "link_text", widget: "string", required: false }
+
+  - name: "services"
+    label: "Services & prices"
+    files:
+      - name: "services"
+        label: "Services & prices"
+        file: "content/services.json"
+        fields:
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            hint: "Prices are EMPTY on purpose — Luke has not set starting prices yet. Leave Price blank and the site shows 'Price on enquiry'. Never invent a price."
+            fields:
+              - { label: "Service name", name: "name", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Deliverables", name: "deliverables", widget: "list", field: { label: "Deliverable", name: "item", widget: "string" } }
+              - { label: "Best for", name: "best_for", widget: "string", required: false }
+              - { label: "Price (leave blank = Price on enquiry)", name: "price", widget: "string", required: false, hint: "e.g. From $150 — only fill in a price Luke has actually set" }
+              - { label: "Price note", name: "price_note", widget: "string", required: false, hint: "Shown when there is no price, e.g. Price on enquiry" }
+
+  - name: "faq"
+    label: "FAQ"
+    files:
+      - name: "faq"
+        label: "Frequently asked questions"
+        file: "content/faq.json"
+        fields:
+          - label: "Questions"
+            name: "faqs"
+            widget: "list"
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }

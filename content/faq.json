@@ -1,0 +1,28 @@
+{
+  "faqs": [
+    {
+      "question": "How much does a project cost?",
+      "answer": "It depends on scope — a single label costs less than a full brand identity. Tell me about your project and I'll send a clear, itemised quote before any work starts. No hidden fees."
+    },
+    {
+      "question": "How long does it take?",
+      "answer": "A label or social ad can be days. A full brand identity or website takes longer. You'll get a realistic timeline with your quote, and I'll stick to it."
+    },
+    {
+      "question": "How do we work together if we're in different time zones?",
+      "answer": "Async-first. We communicate in writing with clear updates at each step, so nothing gets lost and you can review work whenever it suits you."
+    },
+    {
+      "question": "What do I get at the end?",
+      "answer": "Final design files in the formats you need — print-ready and web-ready — plus source files where agreed, so you're never locked in."
+    },
+    {
+      "question": "Can you build my website too, not just design it?",
+      "answer": "Yes. I design and build Wix websites for real clients, and I do UI/UX design — wireframes, landing pages and high-fidelity screens ready for development."
+    },
+    {
+      "question": "What do you need from me to start?",
+      "answer": "Your goals, your audience, and anything you already have — existing logo, product photos, website, or just a rough idea. If you don't have any of that yet, we'll figure it out together in the first step."
+    }
+  ]
+}
