@@ -2,16 +2,11 @@
 # Repo: lukeleslie-stack/luke-portfolio (create it first — see README.md).
 # This file is the admin panel's whole definition: change it and /admin changes.
 backend:
-  name: github
-  repo: lukeleslie-stack/luke-portfolio
+  name: git-gateway
   branch: main
-  # Auth: GitHub OAuth is NOT built into Decap. Use ONE of:
-  #   (a) Netlify hosting + Netlify Identity + Git Gateway (easiest), or
-  #   (b) Cloudflare Pages + a Decap GitHub OAuth proxy Worker.
-  # See README.md step 3 before inviting Luke as an editor.
 
-site_url: https://luke-portfolio.pages.dev
-display_url: https://luke-portfolio.pages.dev
+site_url: https://luke-graphic-design-portfolio.netlify.app
+display_url: https://luke-graphic-design-portfolio.netlify.app
 logo_url: /assets/l-logo.svg
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
